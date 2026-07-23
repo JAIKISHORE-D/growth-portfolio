@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 3.1%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 9%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 6%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 353 100% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 12%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 353 100% 65%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 100% / 0.08;
+    --input: 0 0% 100% / 0.08;
+    --ring: 353 100% 65%;
+    --radius: 0.75rem;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: #080808;
+    color: #ffffff;
+    font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: #FF4D5A;
+    color: #ffffff;
+  }
+
+  /* Scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #080808;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 8px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 77, 90, 0.4);
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(23, 23, 23, 0.5);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .glass-strong {
+    background: rgba(17, 17, 17, 0.75);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+
+  .text-gradient {
+    background: linear-gradient(180deg, #ffffff 0%, #a6a6a6 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-gradient-red {
+    background: linear-gradient(135deg, #FF4D5A 0%, #7A1C1C 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .radial-red {
+    background: radial-gradient(ellipse at top, rgba(255, 77, 90, 0.18) 0%, rgba(122, 28, 28, 0.08) 30%, transparent 60%);
+  }
+
+  .grid-pattern {
+    background-image:
+      linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .noise::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+    opacity: 0.04;
+    pointer-events: none;
+    mix-blend-mode: overlay;
+  }
+
+  .glow-red {
+    box-shadow: 0 0 40px -10px rgba(255, 77, 90, 0.5), 0 0 80px -20px rgba(255, 77, 90, 0.3);
+  }
+
+  .asteroid-field {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .asteroid-field::before,
+  .asteroid-field::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-repeat: no-repeat;
+    opacity: 0.22;
+    filter: blur(0.2px);
+    animation: asteroid-drift 20s linear infinite;
+  }
+
+  .asteroid-field::before {
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(255,255,255,0.75) 0 1px, transparent 2px),
+      radial-gradient(circle at 70% 20%, rgba(255,255,255,0.65) 0 1.2px, transparent 2.4px),
+      radial-gradient(circle at 40% 80%, rgba(255,255,255,0.55) 0 1px, transparent 2px),
+      radial-gradient(circle at 80% 65%, rgba(255,255,255,0.7) 0 1.1px, transparent 2.2px);
+    background-size: 220px 220px, 260px 260px, 240px 240px, 280px 280px;
+    transform: translate3d(0, 0, 0);
+  }
+
+  .asteroid-field::after {
+    background-image:
+      radial-gradient(circle at 12% 70%, rgba(255,77,90,0.45) 0 1.4px, transparent 2.8px),
+      radial-gradient(circle at 55% 45%, rgba(255,77,90,0.35) 0 1px, transparent 2px),
+      radial-gradient(circle at 88% 30%, rgba(255,255,255,0.4) 0 0.9px, transparent 1.8px);
+    background-size: 300px 300px, 320px 320px, 260px 260px;
+    animation-duration: 28s;
+    animation-direction: reverse;
+    opacity: 0.18;
+  }
+
+  .space-wave {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse at 20% 20%, rgba(255,77,90,0.10) 0, transparent 30%),
+      radial-gradient(ellipse at 80% 0%, rgba(255,255,255,0.06) 0, transparent 24%),
+      linear-gradient(180deg, rgba(255,255,255,0.02) 0%, transparent 35%);
+  }
+
+  .space-wave::before,
+  .space-wave::after {
+    content: '';
+    position: absolute;
+    left: -10%;
+    right: -10%;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.08);
+    filter: blur(0.5px);
+    animation: wave-flow 18s ease-in-out infinite alternate;
+  }
+
+  .space-wave::before {
+    top: -15%;
+    height: 220px;
+    transform: rotate(-8deg);
+    opacity: 0.45;
+  }
+
+  .space-wave::after {
+    top: 10%;
+    height: 260px;
+    transform: rotate(8deg);
+    animation-duration: 24s;
+    opacity: 0.28;
+  }
+
+  @keyframes asteroid-drift {
+    0% { transform: translate3d(0, 0, 0) scale(1); }
+    50% { transform: translate3d(3%, -2%, 0) scale(1.04); }
+    100% { transform: translate3d(-3%, 2%, 0) scale(1); }
+  }
+
+  @keyframes wave-flow {
+    0% { transform: translate3d(0, 0, 0) scaleX(0.95) scaleY(1); }
+    100% { transform: translate3d(5%, 8%, 0) scaleX(1.08) scaleY(1.04); }
+  }
+
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+  .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+}

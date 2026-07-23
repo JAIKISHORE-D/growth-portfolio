@@ -1,0 +1,36 @@
+{
+  "name": "Jai Kishore D", 
+  "firstName": "Jai Kishore",
+  "title": "Growth & Product Builder",
+  "tagline": "Building data-driven products using Product Analytics, Growth Experiments, SQL, AI, and Product Strategy.",
+  "summary": "I'm an engineering graduate who thrives at the intersection of technology, business, and user experience. With a passion for Product Management and Growth, I enjoy building data-driven solutions that solve meaningful problems and create lasting impact", 
+  "location": "Bangalore, India",
+  "email": "jaikishore.20050@gmail.com",
+  "phone": "+91-8925311430",
+  "availability": "Open to Growth / Product / Analytics roles",
+  "social": {
+    "linkedin": "https://www.linkedin.com/in/jai-kishore-d-9b3753337",
+    "github": "https://github.com/jaikishore",
+    "twitter": "https://twitter.com/jaikishore"
+  },
+  "resumeUrl": "https://drive.google.com/file/d/1oEmpgLITajLxkhsJUEaz3Y2AOnmBjwdP/view?usp=sharing",
+  "targetCompanies": ["Jar", "Razorpay", "CRED", "Swiggy", "Zepto", "Meesho"],
+  "education": [
+    {
+      "institution": "Sri Venkateswara College of Engineering (SVCE)",
+      "degree": "B.E. Electrical & Electronics Engineering",
+      "duration": "Sep 2022 — May 2026",
+      "gpa": "7.60 / 10.0",
+      "location": "Chennai, India"
+    }
+  ],
+  "certifications": [
+    "Deloitte Technology Job Simulation (Forage) — Project Management & Cross-Functional Collaboration",
+    "Principles of Management — NPTEL",
+    "Microsoft Certified Professional"
+  ],
+  "achievements": [
+    "Outstanding NSS Volunteer Award 2025",
+    "Secretary of Student Council SVCE"
+  ]
+}

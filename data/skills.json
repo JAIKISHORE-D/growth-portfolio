@@ -1,0 +1,28 @@
+{
+  "Product": [
+    "Product Discovery", "Product Management", "Product Strategy", "Product Lifecycle Mgmt", "Requirement Gathering",
+    "PRDs", "User Stories", "Acceptance Criteria", "Feature Prioritization",
+    "Product Roadmapping", "Backlog Management"
+  ],
+  "Growth": [
+    "Growth Analytics", "A/B Testing", "Experiment Analysis", "Funnel Analysis",
+    "Cohort Analysis", "Retention Analysis", "LTV / CAC", "North-Star Metrics",
+    "Lifecycle Campaigns"
+  ],
+  "Analytics": [
+    "Product Analytics", "Product Metrics", "KPI Tracking", "Quantitative Analysis",
+    "Data Validation", "Data Accuracy", "Data-Driven Decisions", "Growth Insights", "Product Insights"
+  ],
+  "Technical": [
+    "SQL", "Python", "Power BI", "DAX", "Excel", "REST APIs", "Database Fundamentals"
+  ],
+  "Tools": [
+    "Jira", "Confluence", "Figma", "Whimsical", "GitHub", "Notion", "Clevertap", "Plotline", "Google Sheets"
+  ],
+  "Methodologies": [
+    "Agile", "Scrum", "Sprint Planning", "Cross-functional Collaboration", "Stakeholder Management"
+  ],
+  "AI": [
+    "ChatGPT", "Claude AI", "Google Gemini", "Prompt Engineering", "AI for Product"
+  ]
+}

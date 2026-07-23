@@ -1,0 +1,108 @@
+[
+  {
+    "id": "schneider",
+    "company": "Schneider Electric Systems India",
+    "role": "Product Management Intern",
+    "image": "/intern banner/Schneider-Electric-Emblem.png",
+    "imageAlt": "Schneider Electric company preview",
+    "duration": "Jul 2025 — Aug 2025",
+    "location": "India",
+    "certificateUrl": "https://drive.google.com/file/d/1sOufPGIvQUZNdarCzGpnl1Sd1_Ra9rre/view?usp=sharing",
+    "responsibilities": [
+      "Maintained project trackers, validated KPI accuracy, and generated actionable product & growth insights for cross-functional stakeholders.",
+      "Monitored task dependencies, identified blockers, and supported Agile sprint planning — contributing to a 25% improvement in on-time milestone completion.",
+      "Built Excel dashboards and KPI reports for quantitative analysis, monitoring growth KPIs and surfacing insights that drove data-driven decisions.",
+      "Collaborated across product, engineering and business teams to translate operational data into product insights."
+    ],
+    "metrics": [
+      { "label": "On-time Milestones", "value": "+25%" },
+      { "label": "Dashboards", "value": "Multiple" },
+      { "label": "Teams Served", "value": "Cross-func" }
+    ],
+    "tech": ["KPI Tracking", "Excel", "Agile", "Sprint Planning", "Stakeholder Mgmt"]
+  },
+  {
+    "id": "lnt",
+    "company": "Larsen & Toubro",
+    "role": "Product Support & Reporting Intern",
+    "image": "/intern banner/lnt.jpg",
+    "imageAlt": "Larsen & Toubro company preview",
+    "duration": "Jun 2024 — Jul 2024",
+    "location": "India",
+    "certificateUrl": "https://drive.google.com/file/d/1_IwPlHTzFqyfhLDmjWDRRx1NUOGl4YIW/view?usp=drive_link",
+    "responsibilities": [
+      "Analyzed operational workflows with technical and business stakeholders to identify process improvements and document functional requirements.",
+      "Authored structured PRDs, user stories, and low-fidelity wireframes in Figma and Whimsical to communicate solution ideas clearly.",
+      "Built automated reporting dashboards in Excel and Python — improving reporting efficiency by 15% and enabling actionable business insights."
+    ],
+    "metrics": [
+      { "label": "Reporting Efficiency", "value": "+15%" },
+      { "label": "PRDs Shipped", "value": "Multiple" },
+      { "label": "Wireframes", "value": "Figma" }
+    ],
+    "tech": ["PRDs", "User Stories", "Figma", "Whimsical", "Excel", "Python"]
+  },
+  {
+    "id": "ieee",
+    "company": "IEEE Madras Section",
+    "role": "Secretary / Joint Secretary",
+    "duration": "Aug 2024 — May 2026",
+    "location": "Chennai",
+    "responsibilities": [
+      "Led cross-functional teams to deliver 20+ technical events with end-to-end ownership.",
+      "Managed planning, stakeholder communication, task delegation, and post-event feedback loops.",
+      "Streamlined internal workflows to improve team collaboration and on-time delivery."
+    ],
+    "metrics": [
+      { "label": "Events Delivered", "value": "20+" },
+      { "label": "Teams Led", "value": "Multiple" }
+    ],
+    "tech": ["Leadership", "Event Ops", "Stakeholder Mgmt"]
+  },
+  {
+    "id": "council",
+    "company": "SVCE Student Council",
+    "role": "Secretary",
+    "duration": "Aug 2025 — May 2026",
+    "location": "SVCE Chennai",
+    "responsibilities": [
+      "Represented 5,000+ students, coordinating with college management on campus-wide events.",
+      "Facilitated communication between students and management for effective decision-making."
+    ],
+    "metrics": [
+      { "label": "Students Represented", "value": "5,000+" }
+    ],
+    "tech": ["Leadership", "Communication", "Program Mgmt"]
+  },
+  {
+    "id": "fodse",
+    "company": "FODSE",
+    "role": "Executive / Treasurer",
+    "duration": "Aug 2023 — Jul 2025",
+    "location": "SVCE Chennai",
+    "responsibilities": [
+      "Collaborated with organizing teams to execute academic & extracurricular initiatives within budget and timeline.",
+      "Managed budgeting and financial planning for departmental events — ensuring efficient resource allocation."
+    ],
+    "metrics": [
+      { "label": "Events Delivered", "value": "15+" },
+      { "label": "Budget Managed", "value": "Multiple" }
+    ],
+    "tech": ["Ops", "Budgeting", "Program Mgmt"]
+  },
+  {
+    "id": "nss",
+    "company": "NSS (National Service Scheme)",
+    "role": "Lead Volunteer",
+    "duration": "Sep 2022 — May 2026",
+    "location": "Community",
+    "responsibilities": [
+      "Led volunteer teams organizing community outreach programs and awareness campaigns.",
+      "Recognized with the Outstanding NSS Volunteer Award 2025."
+    ],
+    "metrics": [
+      { "label": "Recognition", "value": "Award 2025" }
+    ],
+    "tech": ["Volunteer Mgmt", "Community", "Operations"]
+  }
+]

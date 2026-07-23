@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "growth-metrics-dashboard",
+    "title": "Growth Metrics Dashboard",
+    "subtitle": "JAR-inspired FinTech Growth Analytics",
+    "description": "An end-to-end fintech growth analytics project inspired by Jar App — analyzing a 12,500-user product funnel across 15 KPIs to surface the real activation bottleneck.",
+    "problem": "Fintech products often optimize for signup volume, but the actual leak sits deeper in the activation funnel. Without cohort- and channel-level clarity, growth teams misallocate budgets.",
+    "solution": "Built a 4-page interactive Power BI dashboard powered by SQL, Python, and DAX. Ran funnel, cohort, retention, and unit-economics analysis across 6 acquisition channels. Defined a 20-item growth experiment backlog with hypotheses & success metrics.",
+    "outcome": "Identified KYC activation (57.3%) — not signup volume — as the primary drop-off. Surfaced a 13x CAC gap (₹674 vs ₹8,922) between best & worst channels, directly informing budget re-allocation.",
+    "previewImage": "/projectbanner/home-x.webp",
+    "previewAlt": "Growth Metrics Dashboard preview",
+    "dashboardImages": ["/dashboardsimg.jpg/zone1.png", "/dashboardsimg.jpg/zone2.png", "/dashboardsimg.jpg/zone3.png", "/dashboardsimg.jpg/zone4.png"],
+    "tech": ["SQL", "Python", "Power BI", "DAX", "A/B Testing", "Cohort Analysis", "Funnel Analysis", "Retention Analysis"],
+    "metrics": [
+      { "label": "Funnel Users", "value": "12,500" },
+      { "label": "KYC Drop-off", "value": "57.3%" },
+      { "label": "CAC Gap", "value": "13x" }
+    ],
+    "links": {
+      "github": "https://github.com/JAIKISHORE-D/growth-metrics-dashboard-jar",
+      "demo": "#",
+      "caseStudy": "/case-studies/growth-metrics-dashboard"
+    },
+    "accent": "from-rose-500/40 to-red-900/20",
+    "caseStudy": {
+      "problemStatement": "Jar-style fintech apps generate huge top-of-funnel volume, but genuine activation (KYC + first save) lags. The team needed a single source of truth: where users drop, which channels are efficient, and what to test next.",
+      "userResearch": "Analyzed behavior of 12,500 users across acquisition sources, mapping the funnel from install → signup → KYC → first-deposit → D30 retention. Reviewed public product teardowns of Jar, Groww, and INDMoney for benchmarking.",
+      "discovery": "KYC completion was the single largest leak (57.3% drop). Paid social channels had strong signup volume but the worst LTV:CAC. Referral had the strongest cohort retention but was under-invested.",
+      "prd": [
+        "North-star metric: Weekly Active Savers (WAS)",
+        "Secondary KPIs: KYC completion, D7/D30 retention, LTV:CAC by channel",
+        "Guardrails: Support ticket volume, fraud rate"
+      ],
+      "userStories": [
+        "As a growth PM, I want to see WAS trends by channel so I can defend budget re-allocation.",
+        "As a marketing lead, I want channel-level LTV:CAC so I can pause unprofitable spend within 48 hours.",
+        "As an ops analyst, I want data-integrity checks so I trust the numbers I ship."
+      ],
+      "kpiFramework": [
+        { "stage": "Acquisition", "metric": "CAC by channel", "target": "< ₹1,500" },
+        { "stage": "Activation", "metric": "KYC completion", "target": "> 75%" },
+        { "stage": "Retention", "metric": "D30 retention", "target": "> 35%" },
+        { "stage": "Revenue", "metric": "LTV:CAC", "target": "> 3x" }
+      ],
+      "solutionDesign": "A 4-page Power BI dashboard: (1) Executive Overview — WAS + guardrails, (2) Funnel Explorer — stage-by-stage drop-off, (3) Channel Economics — LTV:CAC + payback, (4) Experiment Backlog — 20 prioritized bets with hypotheses.",
+      "metricsSummary": [
+        { "label": "Users Analyzed", "value": "12,500" },
+        { "label": "KPIs Tracked", "value": "15" },
+        { "label": "Data Issues Fixed", "value": "3" },
+        { "label": "Experiments Backlogged", "value": "20" }
+      ],
+      "learnings": [
+        "Signup volume is a vanity metric — activation is where the money is.",
+        "Channel efficiency varies 10x+; never allocate budget by gut feel.",
+        "Instrumentation & data-integrity checks are the foundation of every growth insight."
+      ]
+    }
+  },
+  {
+    "slug": "fodse-community-platform",
+    "title": "FODSE Community Platform",
+    "subtitle": "Product for a 200+ member student community",
+    "description": "A responsive web platform for the FODSE community — consolidating events, initiatives, and registration into one product-led experience.",
+    "problem": "Event info was scattered across WhatsApp, Instagram, and posters — causing missed events, low sign-ups, and heavy manual comms overhead for the exec team.",
+    "solution": "Launched a responsive platform showcasing 15+ events and organizational initiatives. Collaborated with 5+ cross-functional teams to define, prioritize, and deliver product features.",
+    "outcome": "Serving 200+ club members, dramatically improving participant access to event info & registration while reducing manual communication load.",
+    "tech": ["Product Discovery", "PRD", "User Stories", "Figma", "Whimsical", "Jira"],
+    "metrics": [
+      { "label": "Members", "value": "200+" },
+      { "label": "Events Showcased", "value": "15+" },
+      { "label": "Cross-func Teams", "value": "5+" }
+    ],
+    "links": {
+      "github": "#",
+      "demo": "https://www.fodse.pro/",
+      "caseStudy": "/case-studies/fodse-community-platform"
+    },
+    "accent": "from-orange-500/40 to-red-900/20",
+    "previewImage": "/projectbanner/FODSE_logo_without_bg.png",
+    "previewAlt": "FODSE community platform preview",
+    "caseStudy": {
+      "problemStatement": "200+ students, 15+ events per year, zero central discovery surface. Event attendance was capped by whoever saw the WhatsApp forward first.",
+      "userResearch": "Ran informal interviews with 20+ students across years. Top pain: 'I only found out about half the events after they happened.' Exec team pain: 'We spend more time chasing sign-ups than running the event.'",
+      "discovery": "A single, mobile-first product surface with event listings + one-click RSVP would 10x visibility and cut exec workload in half.",
+      "prd": [
+        "MVP: Events listing, event detail, RSVP form, contact page",
+        "V1.1: Member directory, announcements feed",
+        "Success: RSVP conversion rate, event awareness (survey)"
+      ],
+      "userStories": [
+        "As a student, I want a single link to see all upcoming FODSE events.",
+        "As an organizer, I want a live view of who has RSVP'd so I can plan logistics.",
+        "As a treasurer, I want a lightweight system that doesn't add tool cost."
+      ],
+      "kpiFramework": [
+        { "stage": "Awareness", "metric": "Unique visitors / event", "target": "> 150" },
+        { "stage": "Activation", "metric": "RSVP conversion", "target": "> 40%" },
+        { "stage": "Retention", "metric": "Repeat attendees", "target": "> 60%" }
+      ],
+      "solutionDesign": "Mobile-first responsive layout. Event cards with clear CTA. Wireframed in Figma / Whimsical, tracked in Jira with 2-week sprints.",
+      "metricsSummary": [
+        { "label": "Members Served", "value": "200+" },
+        { "label": "Events Live", "value": "15+" },
+        { "label": "Teams Aligned", "value": "5+" }
+      ],
+      "learnings": [
+        "Community products live or die on the first 3 rituals — not features.",
+        "Reducing exec-team workload is as valuable as boosting user metrics.",
+        "Ship the mobile experience first; desktop is a bonus for student products."
+      ]
+    }
+  },
+  {
+    "slug": "ditto-ai-calling",
+    "title": "AI Calling Strategy for Ditto Insurance",
+    "subtitle": "Product Case Study — Discovery to KPI Framework",
+    "description": "A full product case study exploring how conversational AI can lift consultation attendance and operational efficiency for Ditto — from user research to KPI framework.",
+    "problem": "Insurance is trust-heavy and human-advisor-bound. Warm leads go cold within minutes; consultation no-shows cap growth. Advisor time is the constraint.",
+    "solution": "Ran product discovery across Ditto's customer journey, sales funnel, user feedback, and competitive landscape. Designed lifecycle campaigns in Clevertap & Plotline with trigger-based, personalized messaging. Defined A/B hypotheses, growth KPIs, and rollout strategy.",
+    "outcome": "Identified a high-impact automation opportunity to improve consultation attendance and reduce advisor load — with a defined KPI + rollout plan ready for pilot.",
+    "tech": ["Product Discovery", "User Research", "Competitive Analysis", "PRD", "User Stories", "KPI Framework", "Dashboard Design", "Clevertap", "Plotline"],
+    "metrics": [
+      { "label": "Journey Mapped", "value": "E2E" },
+      { "label": "Campaigns", "value": "Lifecycle" },
+      { "label": "Rollout", "value": "Pilot-ready" }
+    ],
+    "links": {
+      "github": "#",
+      "demo": "https://drive.google.com/file/d/1od-WPdiv5etDX6fgQkZGq9c0N3seAVCL/view?usp=sharing",
+      "caseStudy": "/case-studies/ditto-ai-calling"
+    },
+    "accent": "from-red-500/40 to-red-900/20",
+    "previewImage": "/projectbanner/Story of Ditto Insurance - MyHoardings.jpg",
+    "previewAlt": "Ditto Insurance story preview",
+    "caseStudy": {
+      "problemStatement": "Ditto's advisor-led model produces high trust but caps scale. Consultation no-shows and cold warm-leads drag CAC up. The goal: automate the low-value touchpoints without breaking the trust flywheel.",
+      "userResearch": "Analyzed Ditto's customer journey end-to-end, sales funnel stages, public user feedback (Reddit, Twitter, reviews), and benchmarked against Policybazaar, Onsurity, and Acko for conversational touchpoints.",
+      "discovery": "Two automation wedges: (1) instant AI qualification for cold-inbound leads, (2) AI-driven consultation reminders + rescheduling. Both preserve advisor time for high-intent users.",
+      "prd": [
+        "Feature 1: AI intake bot — qualifies lead, books slot, warms up context for human advisor",
+        "Feature 2: Lifecycle nudge engine — reminders, rescheduling, post-consult follow-up",
+        "Guardrails: NPS, complaint rate, human-handoff rate"
+      ],
+      "userStories": [
+        "As a warm lead, I want an instant response so I don't drop off waiting.",
+        "As an advisor, I want pre-qualified leads with context so my call is high-value.",
+        "As a growth lead, I want lifecycle campaigns to lift consultation attendance."
+      ],
+      "kpiFramework": [
+        { "stage": "Acquisition", "metric": "Response time to warm lead", "target": "< 60s" },
+        { "stage": "Activation", "metric": "Consultation attendance", "target": "+15%" },
+        { "stage": "Efficiency", "metric": "Advisor CAC", "target": "-25%" },
+        { "stage": "Quality", "metric": "Post-call NPS", "target": "> 55" }
+      ],
+      "solutionDesign": "Clevertap-based lifecycle journeys with Plotline for in-app nudges. Trigger design: lead status change → nudge / call / SMS. Human handoff for high-intent segments.",
+      "metricsSummary": [
+        { "label": "Journey Stages", "value": "6" },
+        { "label": "Nudge Triggers", "value": "12+" },
+        { "label": "A/B Hypotheses", "value": "8" }
+      ],
+      "learnings": [
+        "In trust-heavy categories, AI wins by protecting advisor time — not replacing it.",
+        "Response latency is the single strongest predictor of insurance conversion.",
+        "A KPI framework with guardrails is what turns a strategy deck into a shippable roadmap."
+      ]
+    }
+  }
+]
