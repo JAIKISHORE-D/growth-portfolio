@@ -4,6 +4,13 @@ A world-class, recruiter-focused portfolio built with Next.js 15, React 19, Tail
 
 Live design inspired by the premium Lovable aesthetic — dark theme, glassmorphism, red gradient accents, smooth scroll-triggered animations.
 
+## 🌐 Live Website
+
+>  🔗 https://growth-portfolio-one.vercel.app/
+> 
+
+---
+
 ## Tech Stack
 
 - **Next.js 15** (App Router)
