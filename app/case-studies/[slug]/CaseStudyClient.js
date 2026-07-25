@@ -65,7 +65,13 @@ export default function CaseStudyClient({ project }) {
                 <Github className="w-3.5 h-3.5" /> GitHub
               </a>
             )}
-            {project.links?.demo && project.links.demo !== '#' && (
+            {project.links?.pdf && (
+              <a href={project.links.pdf} target="_blank" rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-[#FF4D5A] hover:bg-[#ff3b4a] text-xs font-medium text-white transition">
+                <FileText className="w-3.5 h-3.5" /> View PDF
+              </a>
+            )}
+            {project.links?.demo && project.links.demo !== '#' && !project.links.demo.endsWith('.pdf') && (
               <a href={project.links.demo} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full glass hover:bg-white/10 text-xs text-white/80">
                 <ExternalLink className="w-3.5 h-3.5" /> Live Demo

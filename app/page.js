@@ -5,7 +5,7 @@ import { motion, useScroll, useTransform } from 'framer-motion';
 import {
   ArrowRight, ArrowUpRight, Download, Github, Linkedin, Mail, Twitter,
   Sparkles, MapPin, Calendar, Briefcase, TrendingUp, Zap, Circle,
-  ExternalLink, GraduationCap, Award, Layers, Rocket, LineChart, BarChart3, Cpu, Wrench, Workflow, Brain
+  ExternalLink, GraduationCap, Award, Layers, Rocket, LineChart, BarChart3, Cpu, Wrench, Workflow, Brain, FileText
 } from 'lucide-react';
 
 import profile from '@/data/profile.json';
@@ -264,7 +264,7 @@ function ExperienceTimeline() {
                   <div>
                     <div className="flex items-center gap-2 text-xs text-white/50 mb-1 flex-wrap">
                       <Calendar className="w-3 h-3" />{exp.duration}
-                      {exp.location && (<><span className="text-white/20">•</span><MapPin className="w-3 h-3" />{exp.location}</>) }
+                      {exp.location && (<><span className="text-white/20">•</span><MapPin className="w-3 h-3" />{exp.location}</>)}
                     </div>
                     <h3 className="text-xl sm:text-2xl font-semibold text-white tracking-tight">{exp.role}</h3>
                     <p className="text-sm text-[#FF4D5A] mt-0.5 font-medium">{exp.company}</p>
@@ -399,7 +399,13 @@ function ProjectCard({ project, i }) {
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white text-black hover:bg-white/90 text-xs font-medium transition">
               Case Study <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
-            {project.links.demo && project.links.demo !== '#' && (
+            {project.links.pdf && (
+              <a href={project.links.pdf} target="_blank" rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full glass hover:bg-white/10 text-xs text-white/80 transition">
+                <FileText className="w-3.5 h-3.5 text-[#FF4D5A]" /> View PDF
+              </a>
+            )}
+            {project.links.demo && project.links.demo !== '#' && !project.links.demo.endsWith('.pdf') && (
               <a href={project.links.demo} target="_blank" rel="noopener noreferrer"
                 className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full glass hover:bg-white/10 text-xs text-white/80 transition">
                 <ExternalLink className="w-3.5 h-3.5" /> Live
@@ -448,7 +454,7 @@ function LeadershipSection() {
                 <div>
                   <div className="flex items-center gap-2 text-xs text-white/50 mb-1 flex-wrap">
                     <Calendar className="w-3 h-3" />{exp.duration}
-                    {exp.location && (<><span className="text-white/20">•</span><MapPin className="w-3 h-3" />{exp.location}</>) }
+                    {exp.location && (<><span className="text-white/20">•</span><MapPin className="w-3 h-3" />{exp.location}</>)}
                   </div>
                   <h3 className="text-xl sm:text-2xl font-semibold text-white tracking-tight">{exp.role}</h3>
                   <p className="text-sm text-[#FF4D5A] mt-0.5 font-medium">{exp.company}</p>
@@ -589,10 +595,17 @@ function Footer() {
 
 // ---------------- MAIN ----------------
 function App() {
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => {
+    setMounted(true);
+  }, []);
   const { scrollYProgress } = useScroll();
+
   return (
     <main id="main" className="relative min-h-screen bg-[#080808] text-white overflow-x-hidden">
-      <motion.div style={{ scaleX: scrollYProgress }} className="fixed top-0 left-0 right-0 h-[2px] bg-[#FF4D5A] origin-left z-[60]" />
+      {mounted && (
+        <motion.div style={{ scaleX: scrollYProgress }} className="fixed top-0 left-0 right-0 h-[2px] bg-[#FF4D5A] origin-left z-[60]" />
+      )}
       <Navbar />
       <Hero />
       <About />

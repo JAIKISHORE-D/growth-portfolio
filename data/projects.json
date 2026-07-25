@@ -164,5 +164,192 @@
         "A KPI framework with guardrails is what turns a strategy deck into a shippable roadmap."
       ]
     }
+  },
+  {
+    "slug": "blinkit-out-of-stock",
+    "title": "Reducing Out-of-Stock Issues in Blinkit",
+    "subtitle": "Product Management Case Study — Quick Commerce",
+    "description": "A comprehensive product management case study analyzing root causes behind a 35% spike in out-of-stock complaints, prioritizing a ₹25 Lakh inventory & supply-chain solution framework, and establishing a 5-KPI measurement framework.",
+    "problem": "Blinkit observed that monthly active users (MAU) remained stable, but orders per user dropped by 15%, while out-of-stock product complaints surged by 35% — driving user churn to competitors.",
+    "solution": "Conducted root cause analysis across 5 key supply chain drivers. Evaluated 5 initiatives under budget constraints and prioritized a ₹25 Lakh roadmap combining Warehouse Inventory Expansion (₹15 Lakh) and Supplier Replenishment Optimization (₹10 Lakh).",
+    "outcome": "Structured a high-impact, long-term availability framework directly tackling inventory and supply chain bottlenecks while establishing a 5-metric tracking system for completed orders, repeat rates, and customer trust.",
+    "previewImage": "/projectbanner/blinkit-case-study.png",
+    "previewAlt": "Blinkit Case Study preview",
+    "tech": ["Product Management", "Root Cause Analysis", "Trade-off Prioritization", "Supply Chain Ops", "KPI Framework", "Budget Allocation", "Quick Commerce"],
+    "metrics": [
+      { "label": "Stock Complaints", "value": "-35% Target" },
+      { "label": "Orders / User", "value": "+15% Recovery" },
+      { "label": "Budget Strategy", "value": "₹25 Lakh" }
+    ],
+    "links": {
+      "github": "#",
+      "demo": "/Blinkit-CaseStudy.pdf",
+      "caseStudy": "/case-studies/blinkit-out-of-stock",
+      "pdf": "/Blinkit-CaseStudy.pdf"
+    },
+    "accent": "from-emerald-500/40 to-green-900/20",
+    "caseStudy": {
+      "problemStatement": "Blinkit observed stable Monthly Active Users (MAU), but Orders per User dropped by 15% alongside a 35% increase in out-of-stock complaints. Customers were unable to purchase needed items and risked switching to competitors. Goal: Reduce lost orders caused by stock-outs while keeping costs under control.",
+      "userResearch": "Analyzed stock-out rates across categories, dark-store inventory levels, and order failure time/day patterns. Identified that stock unavailability directly damaged repeat order behavior and user retention.",
+      "discovery": "Identified 5 root causes: (1) Low inventory buffer levels, (2) Higher demand than forecasted, (3) Supplier/wholesaler delivery delays, (4) Inaccurate demand predictions, (5) Unmanaged trending/seasonal product spikes. Key data points to analyze: high stock-out categories, dark-store inventory levels, and peak stock-out time windows.",
+      "prd": [
+        "Option A: AI Demand Forecasting — ₹12 Lakh",
+        "Option B: Back-in-Stock Notifications — ₹3 Lakh",
+        "Option C: Suggest Similar Substitute Products — ₹5 Lakh",
+        "Option D: Increase Warehouse Inventory — ₹15 Lakh (Prioritized)",
+        "Option E: Improve Supplier Replenishment Process — ₹10 Lakh (Prioritized)"
+      ],
+      "userStories": [
+        "As a Blinkit customer, I want daily essentials to be consistently in stock so I can rely on 10-minute delivery.",
+        "As a dark-store manager, I want automated supplier replenishment alerts so top SKUs never drop to zero.",
+        "As a product manager, I want to track out-of-stock complaints against inventory levels to balance cost and availability."
+      ],
+      "kpiFramework": [
+        { "stage": "Quality", "metric": "Out-of-Stock Complaints", "target": "-35%" },
+        { "stage": "Conversion", "metric": "Completed Orders", "target": "+15%" },
+        { "stage": "Engagement", "metric": "Orders per Active User", "target": "Recover 15%" },
+        { "stage": "Retention", "metric": "Repeat Customer Rate", "target": "Long-term ↑" },
+        { "stage": "Supply", "metric": "Inventory Availability", "target": "> 98%" }
+      ],
+      "solutionDesign": "Allocated a ₹25 Lakh budget to high-impact root-cause initiatives: ₹15 Lakh to increase warehouse inventory buffers for high-demand products + ₹10 Lakh to overhaul supplier replenishment workflows for faster restocking.",
+      "metricsSummary": [
+        { "label": "Budget Investment", "value": "₹25 Lakh" },
+        { "label": "Target Complaint Cut", "value": "35%" },
+        { "label": "Key Data Points", "value": "3 Core Insights" },
+        { "label": "Case Study Slides", "value": "4 Pages" }
+      ],
+      "learnings": [
+        "Product management is not only about building new app features — solving operational & supply chain problems delivers massive user value.",
+        "A PM must evaluate cost-versus-impact trade-offs under strict budget constraints to select the right initiatives.",
+        "Focusing on root causes (inventory & supply chain) creates long-term impact on customer trust and business performance."
+      ]
+    }
+  },
+  {
+    "slug": "spotify-product-case-study",
+    "title": "Spotify Product Case Study",
+    "subtitle": "Product Strategy — Creator Growth & Podcast Monetization",
+    "description": "A deep-dive product case study for Spotify exploring how to accelerate podcast creator growth and unlock new monetization levers — from user research and competitive analysis to a full PRD and KPI framework.",
+    "problem": "Spotify's podcast listener base was growing, but creator-side growth lagged — with low creator retention, limited monetization tools for mid-tier creators, and a discovery algorithm that concentrated listens on top 1% shows.",
+    "solution": "Conducted end-to-end product discovery: mapped the creator journey, benchmarked against Apple Podcasts & Amazon Music, identified 3 high-leverage opportunity areas, and designed a prioritized feature roadmap with A/B hypotheses and a 5-KPI success framework.",
+    "outcome": "Identified mid-tier creator monetization and algorithmic diversity as the highest-impact levers. Delivered a pilot-ready PRD with defined success metrics, guardrails, and a phased rollout plan targeting 20% improvement in creator 90-day retention.",
+    "previewImage": "/projectbanner/spotify-case-study.png",
+    "previewAlt": "Spotify Product Case Study preview",
+    "tech": ["Product Discovery", "User Research", "Competitive Analysis", "PRD", "User Stories", "KPI Framework", "Creator Monetization", "A/B Testing"],
+    "metrics": [
+      { "label": "Creator Retention Target", "value": "+20%" },
+      { "label": "Opportunity Areas", "value": "3 High-Leverage" },
+      { "label": "Rollout Plan", "value": "Pilot-Ready" }
+    ],
+    "links": {
+      "github": "#",
+      "demo": "#",
+      "caseStudy": "/case-studies/spotify-product-case-study",
+      "pdf": "/Spotify - Product Case Study.pdf"
+    },
+    "accent": "from-green-500/40 to-emerald-900/20",
+    "caseStudy": {
+      "problemStatement": "Spotify dominates music streaming but faces a creator-side problem: podcast creators (especially mid-tier, 1K–100K listeners) churn within 6 months due to poor monetization, opaque analytics, and a discovery algorithm that over-indexes top shows. Goal: improve 90-day creator retention and unlock scalable monetization.",
+      "userResearch": "Analyzed creator feedback on Reddit, Twitter, and public product reviews. Benchmarked Spotify's creator tools against Apple Podcasts Connect and Amazon Music for Podcasters. Identified three creator personas: hobbyist, mid-tier professional, and enterprise studio — each with distinct needs.",
+      "discovery": "Three high-leverage opportunity areas surfaced: (1) Mid-tier creator monetization — Spotify's paid subscription and ad-share tools barely reach creators below 50K listeners; (2) Discovery algorithmic fairness — new and mid-tier shows receive minimal algorithmic boost; (3) Creator analytics depth — current dashboards show plays and followers but not listener loyalty, drop-off points, or episode-level engagement.",
+      "prd": [
+        "Feature 1: Creator Monetization Expansion — lower listener threshold for paid subscriptions from 100 to 1,000 listeners",
+        "Feature 2: Editorial Boost Program — algorithmic slots for curated mid-tier shows to grow organic discovery",
+        "Feature 3: Episode-Level Engagement Analytics — per-episode drop-off, replays, and listener loyalty scores",
+        "Feature 4: Listener Retention Nudges — automated suggestions to creators on episode length, frequency, and topic trends",
+        "Guardrails: Listener NPS, ad revenue per stream, creator churn rate"
+      ],
+      "userStories": [
+        "As a mid-tier podcast creator, I want access to monetization tools with a lower threshold so I can earn from my growing audience.",
+        "As a new creator, I want algorithmic promotion so my show can be discovered without a marketing budget.",
+        "As a creator, I want episode-level analytics showing where listeners drop off so I can improve content quality.",
+        "As a Spotify product manager, I want creator retention KPIs tied to monetization uptake so I can justify feature investment."
+      ],
+      "kpiFramework": [
+        { "stage": "Acquisition", "metric": "New Creator Sign-ups", "target": "+15% QoQ" },
+        { "stage": "Activation", "metric": "First Episode Published", "target": "> 70%" },
+        { "stage": "Retention", "metric": "90-Day Creator Retention", "target": "+20%" },
+        { "stage": "Revenue", "metric": "Monetization Uptake (mid-tier)", "target": "> 25%" },
+        { "stage": "Quality", "metric": "Listener NPS", "target": "> 55" }
+      ],
+      "solutionDesign": "Phased rollout: Phase 1 (0–3 months) — launch episode-level analytics and listener retention nudges; Phase 2 (3–6 months) — lower monetization threshold and launch editorial boost program for mid-tier creators; Phase 3 (6–12 months) — A/B test algorithmic diversity slots and expand subscription tiers.",
+      "metricsSummary": [
+        { "label": "Creator Retention Target", "value": "+20%" },
+        { "label": "Monetization Threshold", "value": "1K Listeners" },
+        { "label": "Feature Phases", "value": "3 Phases" },
+        { "label": "KPIs Defined", "value": "5 Metrics" }
+      ],
+      "learnings": [
+        "Platform growth requires a two-sided strategy — optimizing for listeners alone misses the supply-side creator retention problem.",
+        "Mid-tier creators are the growth engine of any content platform; over-indexing on top creators is a long-term supply risk.",
+        "Analytics depth is a retention tool — creators who understand their audience stay longer and produce better content."
+      ]
+    }
+  },
+  {
+    "slug": "eventra-ai-event-planning",
+    "title": "Eventra — AI Event-Planning Agent",
+    "subtitle": "Product Case Study — From Chaotic Planning to Confident Execution",
+    "description": "A full product case study for Eventra, an AI event-planning agent that eliminates hidden costs, misleading vendor listings, and manual spreadsheet chaos — turning vague event ideas into costed, on-budget, executable plans.",
+    "problem": "People planning events on a fixed budget can't tell what they can realistically afford: platforms show starting prices, vendor quotes are inconsistent formats, hidden charges (GST, travel, overtime) surface too late, and manual tracking across WhatsApp, email, and spreadsheets breaks the moment anything changes.",
+    "solution": "Designed an AI agent with a true all-in cost estimator, quote normaliser, in-budget vendor matcher, change simulator, and trade-off advisor — collapsing weeks of chaotic spreadsheet management into minutes of confident decisions.",
+    "outcome": "North Star metric: Confident bookings — vendors booked through a fully-costed, in-budget plan. Shipped 8 features each mapped to a validated pain point: intent-to-plan builder, true-cost engine, vendor directory, quote analysis, fair compare, budget simulator, trade-off advisor, and an AI reasoning layer.",
+    "previewImage": "/projectbanner/eventra-case-study.png",
+    "previewAlt": "Eventra AI Event Planning Case Study preview",
+    "tech": ["AI Agent Design", "Product Discovery", "User Research", "PRD", "User Stories", "KPI Framework", "Responsible AI", "Job-to-be-Done"],
+    "metrics": [
+      { "label": "Pain Points Solved", "value": "8 Core" },
+      { "label": "Features Shipped", "value": "10 Features" },
+      { "label": "North Star", "value": "Confident Bookings" }
+    ],
+    "links": {
+      "github": "#",
+      "demo": "#",
+      "caseStudy": "/case-studies/eventra-ai-event-planning",
+      "pdf": "/Eventra - Product Case study.pdf"
+    },
+    "accent": "from-violet-500/40 to-purple-900/20",
+    "caseStudy": {
+      "problemStatement": "Event planners on a fixed budget face 6 sequential pain points: scoping with no reference point → guessing a budget → hunting vendors with vague pricing → collecting incomparable quotes → tracking manually across tools → executing with surprises on the day. The core problem: platforms sell on starting prices, quotes are inconsistent, and manual tracking breaks the moment anything changes.",
+      "userResearch": "Mapped the full 6-step planning journey identifying where users feel frustrated, overwhelmed, anxious, and stressed. Identified 12 pain points scored on frequency and user impact. Top 'Must Solve' cluster: unclear true final cost, hidden charges surfacing too late, inability to compare quotes fairly, unknown budget realism, and misleading generic price filters.",
+      "discovery": "Job to be Done: 'When I plan an event on a fixed budget, help me see what's achievable, find vendors whose all-in cost fits, and guide me through changes — so I decide confidently without expensive surprises.' Key insight: users don't need 'vendors under ₹50,000' — they need 'for your date, city & guest count, this vendor's true cost is ₹58,000; the listed ₹40,000 excludes travel, overtime, album & GST.'",
+      "prd": [
+        "My Event Setup — turns a vague idea into a structured plan (Intent → plan)",
+        "Budget Plan — tests if the budget is realistic and allocates it across categories",
+        "Vendor Directory — matches vendors on all-in cost, not list price",
+        "Quote Analysis — extracts line-items from messy uploaded quotes to surface hidden charges",
+        "Vendor Compare — normalises quotes for fair apples-to-apples comparison",
+        "Budget Simulator — recomputes budget instantly when guest count or requirements change",
+        "Trade-Off Advisor — suggests lowest-impact cut when over budget",
+        "AI Reasoning Layer — shows the 'why' behind every recommendation to build trust"
+      ],
+      "userStories": [
+        "As a first-time host, I want to describe my event in plain words and get a structured plan, so I don't have to know where to start.",
+        "As a budget-anxious planner, I want to see every vendor's all-in cost for my exact event, so I'm never surprised by GST or hidden charges.",
+        "As an organiser, I want to upload two quotes and see them normalised side by side, so I can compare fairly and pick real value.",
+        "As a planner, I want to change my guest count and instantly see the budget impact, so I stay in control when plans change.",
+        "As a user over budget, I want the lowest-impact trade-off suggested, so I can cut cost without ruining the event.",
+        "As a cautious buyer, I want to see why a vendor is recommended, so I can trust the suggestion enough to act."
+      ],
+      "kpiFramework": [
+        { "stage": "North Star", "metric": "Confident Bookings (in-budget vendor booked)", "target": "Primary metric" },
+        { "stage": "Diagnostic", "metric": "Intent → Plan completion rate", "target": "> 70%" },
+        { "stage": "Diagnostic", "metric": "True-cost accuracy (estimate vs final invoice)", "target": "Within tolerance" },
+        { "stage": "Guardrail", "metric": "Estimate error rate", "target": "< acceptable band" },
+        { "stage": "Guardrail", "metric": "No fabricated-price complaints", "target": "Zero incidents" }
+      ],
+      "solutionDesign": "AI agent pipeline: Signals ingested (event type, date, city, guest count, budget, preferences, uploaded quotes) → AI engine (intent parser, true all-in cost estimator, quote normaliser, budget allocator, trade-off optimiser, change simulator with reasoning) → Outputs (realistic costed plan, all-in true cost per vendor, fair compare, hidden charges surfaced early, only in-budget vendor matches). Responsible AI guardrail: where vendor data is missing, agent shows clearly-labelled category estimates — never invented exact prices.",
+      "metricsSummary": [
+        { "label": "Must-Solve Pain Points", "value": "6" },
+        { "label": "Features Shipped", "value": "10" },
+        { "label": "User Personas", "value": "3 Types" },
+        { "label": "PDF Slides", "value": "15 Pages" }
+      ],
+      "learnings": [
+        "The best AI products don't add features — they collapse chaos into confidence at the exact moment of user doubt.",
+        "Every feature must map to a validated pain point; nothing should be built without a reason tied to user research.",
+        "Responsible AI design means showing clearly-labelled estimates when data is uncertain — trust is built by transparency, not fabricated precision."
+      ]
+    }
   }
 ]
