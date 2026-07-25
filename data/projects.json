@@ -57,60 +57,6 @@
     }
   },
   {
-    "slug": "fodse-community-platform",
-    "title": "FODSE Community Platform",
-    "subtitle": "Product for a 200+ member student community",
-    "description": "A responsive web platform for the FODSE community — consolidating events, initiatives, and registration into one product-led experience.",
-    "problem": "Event info was scattered across WhatsApp, Instagram, and posters — causing missed events, low sign-ups, and heavy manual comms overhead for the exec team.",
-    "solution": "Launched a responsive platform showcasing 15+ events and organizational initiatives. Collaborated with 5+ cross-functional teams to define, prioritize, and deliver product features.",
-    "outcome": "Serving 200+ club members, dramatically improving participant access to event info & registration while reducing manual communication load.",
-    "tech": ["Product Discovery", "PRD", "User Stories", "Figma", "Whimsical", "Jira"],
-    "metrics": [
-      { "label": "Members", "value": "200+" },
-      { "label": "Events Showcased", "value": "15+" },
-      { "label": "Cross-func Teams", "value": "5+" }
-    ],
-    "links": {
-      "github": "#",
-      "demo": "https://www.fodse.pro/",
-      "caseStudy": "/case-studies/fodse-community-platform"
-    },
-    "accent": "from-orange-500/40 to-red-900/20",
-    "previewImage": "/projectbanner/FODSE_logo_without_bg.png",
-    "previewAlt": "FODSE community platform preview",
-    "caseStudy": {
-      "problemStatement": "200+ students, 15+ events per year, zero central discovery surface. Event attendance was capped by whoever saw the WhatsApp forward first.",
-      "userResearch": "Ran informal interviews with 20+ students across years. Top pain: 'I only found out about half the events after they happened.' Exec team pain: 'We spend more time chasing sign-ups than running the event.'",
-      "discovery": "A single, mobile-first product surface with event listings + one-click RSVP would 10x visibility and cut exec workload in half.",
-      "prd": [
-        "MVP: Events listing, event detail, RSVP form, contact page",
-        "V1.1: Member directory, announcements feed",
-        "Success: RSVP conversion rate, event awareness (survey)"
-      ],
-      "userStories": [
-        "As a student, I want a single link to see all upcoming FODSE events.",
-        "As an organizer, I want a live view of who has RSVP'd so I can plan logistics.",
-        "As a treasurer, I want a lightweight system that doesn't add tool cost."
-      ],
-      "kpiFramework": [
-        { "stage": "Awareness", "metric": "Unique visitors / event", "target": "> 150" },
-        { "stage": "Activation", "metric": "RSVP conversion", "target": "> 40%" },
-        { "stage": "Retention", "metric": "Repeat attendees", "target": "> 60%" }
-      ],
-      "solutionDesign": "Mobile-first responsive layout. Event cards with clear CTA. Wireframed in Figma / Whimsical, tracked in Jira with 2-week sprints.",
-      "metricsSummary": [
-        { "label": "Members Served", "value": "200+" },
-        { "label": "Events Live", "value": "15+" },
-        { "label": "Teams Aligned", "value": "5+" }
-      ],
-      "learnings": [
-        "Community products live or die on the first 3 rituals — not features.",
-        "Reducing exec-team workload is as valuable as boosting user metrics.",
-        "Ship the mobile experience first; desktop is a bonus for student products."
-      ]
-    }
-  },
-  {
     "slug": "ditto-ai-calling",
     "title": "AI Calling Strategy for Ditto Insurance",
     "subtitle": "Product Case Study — Discovery to KPI Framework",
@@ -222,6 +168,67 @@
         "Product management is not only about building new app features — solving operational & supply chain problems delivers massive user value.",
         "A PM must evaluate cost-versus-impact trade-offs under strict budget constraints to select the right initiatives.",
         "Focusing on root causes (inventory & supply chain) creates long-term impact on customer trust and business performance."
+      ]
+    }
+  },
+  {
+    "slug": "livspace-smart-budget-estimator",
+    "title": "Livspace — Smart Budget Estimator",
+    "subtitle": "Product Teardown & Case Study — Home Interiors",
+    "description": "A product management teardown and solution design for Livspace — reducing budget uncertainty before design consultations by surfacing contextual cost estimates on browsing pages and carrying context into bookings.",
+    "problem": "Livspace's price calculator exists as a standalone page disconnected from design inspiration galleries. Users browse kitchen/living room styles without price cues, anchoring on aesthetics before discovering costs and causing budget mismatches in designer meetings.",
+    "solution": "Designed the Smart Budget Estimator (v2): surfaces a lightweight estimate prompt on design pages, pre-fills 4-6 fields (city, BHK, style, tier), and carries selected context directly into consultation booking without repeat data entry.",
+    "outcome": "Structured an 18-slide teardown deck featuring customer journey analysis, JTBD persona, competitive whitespace matrix, MVP vs non-MVP scope, controlled A/B experiment design with guardrails, and a 5-phase gated roadmap.",
+    "previewImage": "/projectbanner/livspace-case-study.png",
+    "previewAlt": "Livspace Product Teardown preview",
+    "tech": ["Product Teardown", "User Research", "Competitive Analysis", "PRD", "User Stories", "Experiment Design", "KPI Framework", "A/B Testing"],
+    "metrics": [
+      { "label": "Teardown Deck", "value": "18 Pages" },
+      { "label": "North Star", "value": "Qualified Bookings" },
+      { "label": "Roadmap Strategy", "value": "5 Phases" }
+    ],
+    "links": {
+      "github": "#",
+      "demo": "/Livspace - Product Breakdown.pdf",
+      "caseStudy": "/case-studies/livspace-smart-budget-estimator",
+      "pdf": "/Livspace - Product Breakdown.pdf"
+    },
+    "accent": "from-amber-600/40 to-yellow-950/20",
+    "caseStudy": {
+      "problemStatement": "Livspace has a standalone price calculator, but it lives on a separate page disconnected from design galleries. Users browse kitchen & living room styles without price cues, anchoring on aesthetics before discovering costs. This causes budget mismatches, repetitive designer conversations, and extra quote revisions.",
+      "userResearch": "Analyzed Livspace's public customer journey across 8 steps: Discover → Explore Designs → Understand Requirements → Estimate Affordability → Book Consultation → Designer Interaction → Quote → Purchase. Defined persona 'First-Time Urban Homeowner' (Age 27-38, 2BHK/3BHK) seeking cost clarity before speaking with designers.",
+      "discovery": "Key insight: Generic BHK-based numbers don't feel personal unless tied to what the user actually browsed. Competitive analysis (HomeLane, Decorpot, IKEA) revealed every major player offers a generic calculator, but none tie cost estimates to the specific design style being browsed.",
+      "prd": [
+        "Feature 1: Contextual prompt on top 2-3 design/category pages ('See estimated cost for this style')",
+        "Feature 2: 4-6 field mobile-first estimator pre-filled with city & browsed style context",
+        "Feature 3: 3-tier investment ranges (Essential, Balanced, Premium) with explicit inclusions/exclusions",
+        "Feature 4: Seamless pre-filled consultation handoff passing inputs to designer CRM",
+        "Guardrails: Form abandonment rate, latency, estimate-vs-final-quote deviation, cancellation rate"
+      ],
+      "userStories": [
+        "As a home planning customer, I want to see an estimated cost for the exact style I'm browsing, so I know if it fits my budget before booking.",
+        "As a user booking a consultation, I want my calculator inputs pre-filled in the booking form, so I don't repeat data entry.",
+        "As an interior designer, I want visibility into the style and budget range the user anchored on, so our first meeting is productive.",
+        "As a product manager, I want to track qualified consultation bookings influenced by the estimator, so I can validate demand before building AI personalization."
+      ],
+      "kpiFramework": [
+        { "stage": "North Star", "metric": "Qualified consultations influenced by estimator", "target": "Primary Goal" },
+        { "stage": "Primary", "metric": "Estimator completion & conversion to booking", "target": "Tracked" },
+        { "stage": "Secondary", "metric": "Time from lead to booking & quote iterations", "target": "Reduced" },
+        { "stage": "Experience", "metric": "CSAT & Estimate usefulness rating", "target": "> 80%" },
+        { "stage": "Guardrail", "metric": "Estimate vs final quote deviation", "target": "< 15%" }
+      ],
+      "solutionDesign": "Gated 5-Phase Roadmap: Phase 0 (Validate - user research & analytics) → Phase 1 (MVP - contextual pilot in 1-2 cities) → Phase 2 (Optimize - A/B testing & calibration) → Phase 3 (Intelligence - natural language requirements & style recommendations) → Phase 4 (Ecosystem - financing & saved projects).",
+      "metricsSummary": [
+        { "label": "Teardown Deck", "value": "18 Pages" },
+        { "label": "Gated Roadmap", "value": "5 Phases" },
+        { "label": "Prioritized Bet", "value": "MVP Pilot" },
+        { "label": "PDF Case Study", "value": "Available" }
+      ],
+      "learnings": [
+        "Clarity before commitment — surface cost transparency at the exact point of inspiration.",
+        "Validate then earn the right to personalize — test simpler rule-based contextual links before investing in complex AI advisors.",
+        "Carrying user context forward removes repeat data entry friction and equips designers for higher-intent first meetings."
       ]
     }
   },
@@ -349,6 +356,60 @@
         "The best AI products don't add features — they collapse chaos into confidence at the exact moment of user doubt.",
         "Every feature must map to a validated pain point; nothing should be built without a reason tied to user research.",
         "Responsible AI design means showing clearly-labelled estimates when data is uncertain — trust is built by transparency, not fabricated precision."
+      ]
+    }
+  },
+  {
+    "slug": "fodse-community-platform",
+    "title": "FODSE Community Platform",
+    "subtitle": "Product for a 200+ member student community",
+    "description": "A responsive web platform for the FODSE community — consolidating events, initiatives, and registration into one product-led experience.",
+    "problem": "Event info was scattered across WhatsApp, Instagram, and posters — causing missed events, low sign-ups, and heavy manual comms overhead for the exec team.",
+    "solution": "Launched a responsive platform showcasing 15+ events and organizational initiatives. Collaborated with 5+ cross-functional teams to define, prioritize, and deliver product features.",
+    "outcome": "Serving 200+ club members, dramatically improving participant access to event info & registration while reducing manual communication load.",
+    "tech": ["Product Discovery", "PRD", "User Stories", "Figma", "Whimsical", "Jira"],
+    "metrics": [
+      { "label": "Members", "value": "200+" },
+      { "label": "Events Showcased", "value": "15+" },
+      { "label": "Cross-func Teams", "value": "5+" }
+    ],
+    "links": {
+      "github": "#",
+      "demo": "https://www.fodse.pro/",
+      "caseStudy": "/case-studies/fodse-community-platform"
+    },
+    "accent": "from-orange-500/40 to-red-900/20",
+    "previewImage": "/projectbanner/FODSE_logo_without_bg.png",
+    "previewAlt": "FODSE community platform preview",
+    "caseStudy": {
+      "problemStatement": "200+ students, 15+ events per year, zero central discovery surface. Event attendance was capped by whoever saw the WhatsApp forward first.",
+      "userResearch": "Ran informal interviews with 20+ students across years. Top pain: 'I only found out about half the events after they happened.' Exec team pain: 'We spend more time chasing sign-ups than running the event.'",
+      "discovery": "A single, mobile-first product surface with event listings + one-click RSVP would 10x visibility and cut exec workload in half.",
+      "prd": [
+        "MVP: Events listing, event detail, RSVP form, contact page",
+        "V1.1: Member directory, announcements feed",
+        "Success: RSVP conversion rate, event awareness (survey)"
+      ],
+      "userStories": [
+        "As a student, I want a single link to see all upcoming FODSE events.",
+        "As an organizer, I want a live view of who has RSVP'd so I can plan logistics.",
+        "As a treasurer, I want a lightweight system that doesn't add tool cost."
+      ],
+      "kpiFramework": [
+        { "stage": "Awareness", "metric": "Unique visitors / event", "target": "> 150" },
+        { "stage": "Activation", "metric": "RSVP conversion", "target": "> 40%" },
+        { "stage": "Retention", "metric": "Repeat attendees", "target": "> 60%" }
+      ],
+      "solutionDesign": "Mobile-first responsive layout. Event cards with clear CTA. Wireframed in Figma / Whimsical, tracked in Jira with 2-week sprints.",
+      "metricsSummary": [
+        { "label": "Members Served", "value": "200+" },
+        { "label": "Events Live", "value": "15+" },
+        { "label": "Teams Aligned", "value": "5+" }
+      ],
+      "learnings": [
+        "Community products live or die on the first 3 rituals — not features.",
+        "Reducing exec-team workload is as valuable as boosting user metrics.",
+        "Ship the mobile experience first; desktop is a bonus for student products."
       ]
     }
   }

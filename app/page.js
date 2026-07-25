@@ -125,9 +125,6 @@ function Hero() {
             className="group inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#FF4D5A] hover:bg-[#ff3b4a] text-white font-medium transition-all glow-red">
             View Projects <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
           </a>
-          <a href={profile.resumeUrl} download className="group inline-flex items-center gap-2 px-6 py-3 rounded-full glass hover:bg-white/10 text-white font-medium transition">
-            Download Resume <Download className="w-4 h-4 transition-transform group-hover:translate-y-0.5" />
-          </a>
         </motion.div>
 
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, delay: 1.2 }}
