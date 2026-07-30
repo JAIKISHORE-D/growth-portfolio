@@ -1,5 +1,81 @@
 [
   {
+    "slug": "highways-26",
+    "title": "HIGHWAYS'26 — National Cultural & Technical Fest",
+    "subtitle": "Flagship Project Management Case Study | ₹70L Budget & 10,000+ Attendees",
+    "description": "Led the end-to-end planning and execution of HIGHWAYS'26, a large-scale national-level cultural and technical fest with a ₹70 lakh project budget, 10,000+ attendees, 50+ technical and non-technical events, high-profile artist concerts, 30+ sponsors, and 20+ cross-functional teams.",
+    "problem": "Executing a ₹70L live cultural and technical fest across 3 days with 10,000+ attendees requires managing tight deadlines, zero room for live error, complex financial allocations, multi-vendor coordination, artist logistics, and cross-functional leadership across 20+ teams.",
+    "solution": "Structured a 5-phase project management lifecycle (Initiation → Planning → Execution Prep → Live Execution → Closure), managed a ₹70L budget, secured ₹20L sponsorship across 30+ partners, established risk mitigation frameworks, and led 20+ workstreams.",
+    "outcome": "Delivered a flawless 3-day fest serving 10,000+ attendees, delivering 50+ events, securing 30+ sponsors, managing ₹70L budget with zero financial deficit, and coordinating 20+ cross-functional teams under a fixed deadline.",
+    "previewImage": "/projectbanner/highways/council-team.jpg",
+    "previewAlt": "HIGHWAYS'26 Student Council Leadership Team — National-Level Cultural and Technical Fest",
+    "dashboardImages": [
+      "/projectbanner/highways/council-team.jpg",
+      "/projectbanner/highways/hero-cover.png",
+      "/projectbanner/highways/team-planning.png",
+      "/projectbanner/highways/stage-production.png",
+      "/projectbanner/highways/concert-crowd.png",
+      "/projectbanner/highways/artist-performance.png"
+    ],
+    "tech": [
+      "Project Management",
+      "₹70L Budget Allocation",
+      "Cross-Functional Leadership",
+      "₹20L Sponsorship Strategy",
+      "Vendor & Artist Ops",
+      "Risk Mitigation",
+      "Schedule Tracking"
+    ],
+    "metrics": [
+      { "label": "Project Budget", "value": "₹70L" },
+      { "label": "Sponsorship", "value": "₹20L" },
+      { "label": "Attendees", "value": "10,000+" },
+      { "label": "Cross-Func Teams", "value": "20+" }
+    ],
+    "links": {
+      "github": "#",
+      "demo": "#",
+      "caseStudy": "/case-studies/highways-26"
+    },
+    "accent": "from-[#FF4D5A]/50 to-red-950/30",
+    "caseStudy": {
+      "problemStatement": "Executing HIGHWAYS’26 demanded end-to-end governance of a ₹70,00,000 budget, 10,000+ live participants, 50+ simultaneous events, 30+ commercial sponsors, and 20+ cross-functional teams with zero margin for operational or financial failure.",
+      "userResearch": "Synthesized stakeholder requirements across SVCE management, faculty committees, 20+ student team leads, external sound/light vendors, VVIP artist managers, security agencies, and 10,000+ student attendees to establish baseline SLAs and safety protocols.",
+      "discovery": "Identified critical path bottlenecks: (1) Stage & sound tech setup dependencies, (2) Artist timing and VVIP security protocols, (3) Cash flow synchronization between sponsor installments and vendor advances, (4) Crowd movement & venue capacity management.",
+      "prd": [
+        "Phase 1: Initiation & Scope Lock (Dec 2025)",
+        "Phase 2: Planning & Sponsorship Strategy (Jan–Feb 2026)",
+        "Phase 3: Execution Prep & Vendor SLA Finalization (Mar 2026)",
+        "Phase 4: 3-Day Live Execution & War Room Ops (Apr 2026)",
+        "Phase 5: Financial Reconciliation & Post-Event Closure"
+      ],
+      "userStories": [
+        "As a Project Lead, I need real-time milestone tracking across 20+ teams so critical path delays are surfaced 48h before live execution.",
+        "As a Sponsorship Lead, I need structured pitch decks and deliverable tracking to secure ₹20L+ across 30+ brand partners.",
+        "As an Operations Lead, I need venue capacity and crowd flow maps so 10,000+ attendees navigate 50+ concurrent events safely."
+      ],
+      "kpiFramework": [
+        { "stage": "Governance", "metric": "Budget Variance", "target": "0% Deficit (₹70L)" },
+        { "stage": "Revenue", "metric": "Sponsorship Capital", "target": "₹20,00,000+" },
+        { "stage": "Scale", "metric": "Live Attendance", "target": "10,000+ Participants" },
+        { "stage": "Delivery", "metric": "Events Completed", "target": "50/50 On Schedule" },
+        { "stage": "Safety", "metric": "Incident Rate", "target": "Zero Safety Violations" }
+      ],
+      "solutionDesign": "Established a War-Room Command Structure with 5-phase lifecycle tracking, central SLA calendar, real-time issue escalation pathways, ₹70L budget breakdown with contingency reserve, and a 30+ sponsor deliverable matrix.",
+      "metricsSummary": [
+        { "label": "Total Budget Managed", "value": "₹70L" },
+        { "label": "Sponsorship Secured", "value": "₹20L" },
+        { "label": "Brand Partners", "value": "30+" },
+        { "label": "Teams Coordinated", "value": "20+" }
+      ],
+      "learnings": [
+        "High-stakes live projects require ruthless critical-path mapping — sound checks and artist arrivals dictate the entire evening schedule.",
+        "Cross-functional alignment relies on single-source-of-truth document hubs rather than fragmented chat threads.",
+        "Contingency buffers (10% on budget, 30m on schedules) are essential for absorbing unexpected live operational variables."
+      ]
+    }
+  },
+  {
     "slug": "growth-metrics-dashboard",
     "title": "Growth Metrics Dashboard",
     "subtitle": "JAR-inspired FinTech Growth Analytics",
