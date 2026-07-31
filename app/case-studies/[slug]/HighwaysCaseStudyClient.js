@@ -17,8 +17,8 @@ export default function HighwaysCaseStudyClient({ project }) {
   const [activeGalleryTab, setActiveGalleryTab] = useState('All');
   const [activeVizTab, setActiveVizTab] = useState('timeline');
 
-  // Hero Cover Image — primary is the council team photo
-  const heroImage = project.previewImage || '/projectbanner/highways/council-team.jpg';
+  // Hero Cover Image — primary is the leadership banner photo
+  const heroImage = project.previewImage || '/projectbanner/highways/highways-banner.jpg';
 
   // Metrics Data
   const metricsAtAGlance = [
@@ -259,6 +259,12 @@ export default function HighwaysCaseStudyClient({ project }) {
 
   // Gallery Images
   const galleryItems = [
+    {
+      title: 'HIGHWAYS’26 Leadership Team Banner',
+      category: 'Team Leadership',
+      image: '/projectbanner/highways/highways-banner.jpg',
+      caption: 'Jaikishore with senior leadership during HIGHWAYS’26 national-level fest planning & execution.'
+    },
     {
       title: 'HIGHWAYS’26 Student Council Leadership Team',
       category: 'Team Leadership',
