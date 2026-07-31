@@ -76,6 +76,76 @@
     }
   },
   {
+    "slug": "model-phoebus-cartel-mpc-30",
+    "title": "Model Phoebus Cartel \"MPC 3.0\" — National-Level Technical Summit (IEEE SB)",
+    "subtitle": "Flagship Project-Management Case Simulation | IEEE SB",
+    "description": "Led the end-to-end project planning, 4-round execution, and multi-stakeholder governance of MPC 3.0 — a flagship national-level technical summit simulation under IEEE Student Branch where participating teams transformed historical industry failures into viable, real-world business solutions.",
+    "problem": "Designing and executing a high-stakes, multi-stage project management summit simulation requiring real-time crisis scenarios, historical failure case studies, multi-stakeholder alignment, and college management approvals under fixed event timelines.",
+    "solution": "Structured an end-to-end project planning framework, orchestrated 4 execution rounds simulating corporate turnaround strategies, coordinated 5 key stakeholder groups (faculty, college management, IEEE office bearers, student leads, external judges), and established milestone tracking and risk mitigation protocols.",
+    "outcome": "Flawlessly executed 4 competitive simulation rounds, aligned 5 stakeholder groups with zero schedule delays, achieved 100% milestone delivery, and earned official recognition from the IEEE Madras Section.",
+    "previewImage": "/IEEE/mpc-30-banner.jpeg",
+    "previewAlt": "Model Phoebus Cartel MPC 3.0 National-Level Technical Summit Banner",
+    "dashboardImages": [
+      "/IEEE/mpc-30-banner.jpeg"
+    ],
+    "tech": [
+      "Project Management",
+      "End-to-End Planning",
+      "4-Round Execution",
+      "5 Stakeholder Groups",
+      "College Management Ops",
+      "Risk Management",
+      "Milestone Tracking",
+      "IEEE SB Leadership"
+    ],
+    "metrics": [
+      { "label": "Execution Rounds", "value": "4 Rounds" },
+      { "label": "Stakeholder Groups", "value": "5 Groups" },
+      { "label": "Section Recognition", "value": "IEEE Recognition" }
+    ],
+    "links": {
+      "github": "#",
+      "demo": "#",
+      "caseStudy": "/case-studies/model-phoebus-cartel-mpc-30"
+    },
+    "accent": "from-cyan-500/40 to-blue-900/20",
+    "caseStudy": {
+      "problemStatement": "Executing Model Phoebus Cartel \"MPC 3.0\" demanded end-to-end project management governance to orchestrate a national-level technical summit simulation. Student teams deconstructed historical corporate and industrial failures and transformed them into sustainable, real-world business solutions across 4 high-intensity rounds while managing real-time crisis scenarios and strict institutional constraints.",
+      "userResearch": "Synthesized operational and strategic requirements across 5 distinct stakeholder groups: college management, faculty advisory board, IEEE Madras Section representatives, external industry evaluation judges, and participating student teams. Established clear SLAs for round transitions, judging rubrics, and risk escalation pathways.",
+      "discovery": "Identified critical path bottlenecks: (1) Dynamic scenario release & time-box synchronization across 4 simulation rounds, (2) Multi-stakeholder evaluation rubric alignment across industry and faculty panels, (3) College management administrative clearances and venue allocation, (4) Managing real-time crisis escalation and contingency risk buffers.",
+      "prd": [
+        "Phase 1: Summit Architecture & Case Curation (Historical failure case mapping)",
+        "Phase 2: 5-Stakeholder Governance & Institutional Clearances (College Management & IEEE SB)",
+        "Phase 3: 4-Round Execution Design (Deconstruction → Turnaround → Negotiation → Executive Pitch)",
+        "Phase 4: Live Event Operations & Real-Time Risk Mitigation Protocols",
+        "Phase 5: Evaluation Framework, IEEE Madras Section Recognition & Post-Summit Closure"
+      ],
+      "userStories": [
+        "As an Event Lead, I need real-time milestone tracking across all 4 execution rounds so dynamic crisis scenarios trigger on schedule.",
+        "As a Participant Team, I need realistic business failure case studies and transparent evaluation rubrics to formulate viable turnaround strategies.",
+        "As College Management & IEEE SB Leadership, we require full compliance with institutional policies, safety standards, and schedule commitments."
+      ],
+      "kpiFramework": [
+        { "stage": "Planning", "metric": "Stakeholder Alignment", "target": "100% (5/5 Groups)" },
+        { "stage": "Execution", "metric": "Simulation Rounds", "target": "4/4 On Schedule" },
+        { "stage": "Governance", "metric": "Milestone Compliance", "target": "100% On-Time" },
+        { "stage": "Recognition", "metric": "IEEE Section Honor", "target": "IEEE Madras Awarded" }
+      ],
+      "solutionDesign": "Designed a 4-round execution model: Round 1 (Failure Deconstruction), Round 2 (Business & Financial Re-engineering), Round 3 (Stakeholder Negotiation & Live Crisis Management), and Round 4 (Executive Pitch to IEEE & Industry Judges). Built single-source-of-truth milestone dashboards and contingency risk buffers.",
+      "metricsSummary": [
+        { "label": "Simulation Rounds", "value": "4 Rounds" },
+        { "label": "Stakeholder Groups", "value": "5 Groups" },
+        { "label": "Institutional Honor", "value": "IEEE Recognition" },
+        { "label": "Schedule Delay", "value": "0 Mins" }
+      ],
+      "learnings": [
+        "End-to-end project management in multi-stage events requires ruthless critical-path tracking to keep complex dependencies on schedule.",
+        "Coordinating 5 stakeholder groups successfully hinges on proactive communication, transparent evaluation rubrics, and clear governance boundaries.",
+        "Building risk management buffers into live execution allows teams to navigate unexpected operational changes seamlessly."
+      ]
+    }
+  },
+  {
     "slug": "growth-metrics-dashboard",
     "title": "Growth Metrics Dashboard",
     "subtitle": "JAR-inspired FinTech Growth Analytics",
